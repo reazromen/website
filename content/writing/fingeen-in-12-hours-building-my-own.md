@@ -16,10 +16,6 @@ draft: false
 featured: true
 language: en
 eyebrow: Founder note
-outputs:
-- url: /posts/fingeen-in-12-hours-building-my-own.html
-  template: cms/templates/posts/posts--fingeen-in-12-hours-building-my-own.tpl
-  source: cms/templates/posts/posts--fingeen-in-12-hours-building-my-own.json
 ---
 
 # 12 Hours. One Launch. Years of Experience Behind It.
