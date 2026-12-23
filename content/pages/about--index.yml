@@ -1,6 +1,6 @@
-title: About
-browser_title: About — Reaz Romen
-description: About Reaz Romen.
+title: About Reaz Romen
+browser_title: About Reaz Romen — Edge Robotics, IoT Intelligence & Security
+description: Reaz Romen — systems engineer and founder of FINGEEN, focused on edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems.
 url: /about/index.html
 draft: false
 blocks:
@@ -8,35 +8,20 @@ blocks:
   label: About
   body: About
 - id: BLOCK1
-  label: I'm Reaz Romen, a CTO and systems engineer working across embedded computing,
-    communications, i
-  body: I'm Reaz Romen, a CTO and systems engineer working across embedded computing,
-    communications, infrastructure, and applied AI.
+  label: I’m Reaz Romen, a systems engineer and founder of FINGEEN. My current focus is edge robotics, IoT de
+  body: I’m Reaz Romen, a systems engineer and founder of FINGEEN. My current focus is edge robotics, IoT device intelligence and embedded security, grounded in firmware, real-time communications and resilient cloud-edge infrastructure.
 - id: BLOCK2
-  label: 'My work often starts below the application layer: firmware, audio paths,
-    network protocols, dev'
-  body: 'My work often starts below the application layer: firmware, audio paths,
-    network protocols, device telemetry, distributed services, and the infrastructure
-    required to operate them reliably.'
+  label: 'My work often starts below the application layer: firmware, sensors, audio, network protocols, devic'
+  body: 'My work often starts below the application layer: firmware, sensors, audio, network protocols, device telemetry and the infrastructure needed to operate connected systems reliably.'
 - id: BLOCK3
-  label: I like systems where hardware, networks, and software meet. That might mean
-    tracing an RTP stre
-  body: I like systems where hardware, networks, and software meet. That might mean
-    tracing an RTP stream, debugging an ESP32 audio path, designing a backend control
-    plane, instrumenting a distributed service, or following a signal from a physical
-    sensor all the way to an operational dashboard.
+  label: My current direction brings together edge robotics, device intelligence, embedded security and cloud
+  body: My current direction brings together edge robotics, device intelligence, embedded security and cloud-edge systems. I want machines to remain useful when networks fail, and to be inspectable when they do not behave as expected.
 - id: BLOCK4
-  label: For me, programming is less about a particular language and more about building
-    systems that so
-  body: For me, programming is less about a particular language and more about building
-    systems that solve real problems. Code is one layer. The interesting part is understanding
-    how the layers interact, where they fail, and how to make the whole system dependable.
+  label: I prefer evidence over assumptions, mature research and reusable implementations over unnecessary re
+  body: I prefer evidence over assumptions, mature research and reusable implementations over unnecessary reinvention. I document failures, verification and recovery, not only successful demos.
 - id: BLOCK5
-  label: I currently work as CTO at LOUPKIDS , where my work spans embedded firmware,
-    real-time communic
-  body: I currently work as CTO at **LOUPKIDS**, where my work spans embedded firmware,
-    real-time communications, backend architecture, device infrastructure, and production
-    operations.
+  label: My work at LOUPKIDS has spanned firmware, real-time communications, backend architecture and product
+  body: My work at LOUPKIDS has spanned firmware, real-time communications, backend architecture and production operations. At [FINGEEN](https://fingeen.com/), I explore robotics, IoT and intelligent physical products through ongoing experiments and prototypes.
 lists: []
 template: cms/templates/pages/about--index.tpl
 source: cms/templates/pages/about--index.json

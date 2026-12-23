@@ -1,21 +1,18 @@
-title: Problems that did not fit inside one layer.
-browser_title: Work — Reaz Romen
-description: Case studies across embedded voice devices, Linux infrastructure, observability
-  validation and SIP/RTP systems.
+title: From embedded devices to secure, intelligent systems.
+browser_title: Work — Edge Robotics, IoT Intelligence & Security — Reaz Romen
+description: Engineering portfolio across embedded systems, edge intelligence, device security, wireless sensing, cloud-edge infrastructure and real-time communications.
 url: /portfolio.html
 draft: false
 blocks:
 - id: BLOCK0
-  label: WORK / SYSTEMS CASE STUDIES
-  body: WORK / SYSTEMS CASE STUDIES
+  label: WORK / CONNECTED INTELLIGENT SYSTEMS
+  body: WORK / CONNECTED INTELLIGENT SYSTEMS
 - id: BLOCK1
-  label: Problems that did not fit inside one layer.
-  body: Problems that did not fit inside one layer.
+  label: From embedded devices to secure, intelligent systems.
+  body: From embedded devices to secure, intelligent systems.
 - id: BLOCK2
-  label: 'These case studies focus on the engineering path: what failed, which boundaries
-    mattered, how t'
-  body: 'These case studies focus on the engineering path: what failed, which boundaries
-    mattered, how the system was isolated, and what made the result verifiable.'
+  label: Case studies and prototypes across edge robotics, device intelligence, IoT security and cloud-edge i
+  body: 'Case studies and prototypes across edge robotics, device intelligence, IoT security and cloud-edge infrastructure. The engineering evidence matters: what failed, what was measured and what made the result verifiable.'
 - id: BLOCK3
   label: Embedded firmware / real-time audio / SIP-RTP
   body: Embedded firmware / real-time audio / SIP-RTP
@@ -61,18 +58,14 @@ blocks:
   body: Testing whether monitoring detects real failure, including deliberately creating
     load and proving the complete alert path rather than trusting dashboards.
 - id: BLOCK15
-  label: Everything here is something I actually built, deployed, integrated or prototyped.
-  body: Everything here is something I actually built, deployed, integrated or prototyped.
+  label: 'Engineering inventory: built systems, integrations and prototypes.'
+  body: 'Engineering inventory: built systems, integrations and prototypes.'
 - id: BLOCK16
-  label: 'The four case studies above go deep. This index is intentionally broader:
-    devices, firmware, te'
-  body: 'The four case studies above go deep. This index is intentionally broader:
-    devices, firmware, telecom systems, infrastructure, sensing experiments, control
-    planes and web/data tools. Derived systems are described as integrations rather
-    than claimed as original upstream software.'
+  label: Projects are grouped by their primary engineering contribution. Existing status labels distinguish p
+  body: Projects are grouped by their primary engineering contribution. Existing status labels distinguish prototypes, deployed systems and test tooling. Derived systems remain credited as integrations, not original upstream software.
 - id: BLOCK17
-  label: Apps & Control Planes
-  body: Apps & Control Planes
+  label: Device Security & Fleet Operations
+  body: Device Security & Fleet Operations
 - id: BLOCK18
   label: LOUP Parent Android App
   body: LOUP Parent Android App
@@ -115,8 +108,8 @@ blocks:
     state, reproducible source pinning and restore-tested backups; external publishing
     remains deliberately disarmed until credentials are configured.
 - id: BLOCK28
-  label: Embedded & Devices
-  body: Embedded & Devices
+  label: Edge Robotics, Embedded Systems & Device Intelligence
+  body: Edge Robotics, Embedded Systems & Device Intelligence
 - id: BLOCK29
   label: LOUP ESP32-S3 Connected Voice Device
   body: LOUP ESP32-S3 Connected Voice Device
@@ -150,8 +143,8 @@ blocks:
   body: ESP32-S3 camera firmware with Wi-Fi bring-up, browser live view, MJPEG streaming
     and still-image capture for an OV2640-class camera board.
 - id: BLOCK37
-  label: Infrastructure & Operations
-  body: Infrastructure & Operations
+  label: Cloud-Edge Infrastructure & Reliability
+  body: Cloud-Edge Infrastructure & Reliability
 - id: BLOCK38
   label: Infrastructure Operations Platform
   body: Infrastructure Operations Platform
@@ -226,8 +219,8 @@ blocks:
   body: Nomad-based compute path across multiple machines with deterministic build
     execution and fallback capacity rather than tying jobs to one workstation.
 - id: BLOCK56
-  label: Voice & Telecom
-  body: Voice & Telecom
+  label: Real-Time Communications & Telecom
+  body: Real-Time Communications & Telecom
 - id: BLOCK57
   label: VoIP & Real-Time Communications Infrastructure
   body: VoIP & Real-Time Communications Infrastructure
@@ -253,8 +246,8 @@ blocks:
   body: SIP edge and FreeSWITCH load-balancing layer with ESL health checks, REGISTER/INVITE
     proxying, round-robin routing, config reload and Prometheus health surfaces.
 - id: BLOCK63
-  label: Web & Data Systems
-  body: Web & Data Systems
+  label: Applied Web, Data & Automation
+  body: Applied Web, Data & Automation
 - id: BLOCK64
   label: Ambient Signal Observatory
   body: Ambient Signal Observatory
@@ -281,8 +274,8 @@ blocks:
     case studies, admin workflow and public portfolio, with a parallel Tor v3 publishing
     path.
 - id: BLOCK70
-  label: Wireless & Sensing
-  body: Wireless & Sensing
+  label: Wireless, Sensing & Mesh Intelligence
+  body: Wireless, Sensing & Mesh Intelligence
 - id: BLOCK71
   label: Grander CSI ESP32-S3 Firmware
   body: Grander CSI ESP32-S3 Firmware
@@ -362,8 +355,8 @@ blocks:
   label: COMPLETE PROJECT INDEX
   body: COMPLETE PROJECT INDEX
 - id: BLOCK94
-  label: '01'
-  body: '01'
+  label: '03'
+  body: '03'
 - id: BLOCK95
   label: Runnable prototype
   body: Runnable prototype
@@ -473,8 +466,8 @@ blocks:
   label: View project
   body: View project
 - id: BLOCK131
-  label: '02'
-  body: '02'
+  label: '01'
+  body: '01'
 - id: BLOCK132
   label: Built / prototype
   body: Built / prototype
@@ -569,8 +562,8 @@ blocks:
   label: View project
   body: View project
 - id: BLOCK163
-  label: '03'
-  body: '03'
+  label: '04'
+  body: '04'
 - id: BLOCK164
   label: Built / deployed
   body: Built / deployed
@@ -767,8 +760,8 @@ blocks:
   label: View project
   body: View project
 - id: BLOCK229
-  label: '04'
-  body: '04'
+  label: '05'
+  body: '05'
 - id: BLOCK230
   label: Built / operated
   body: Built / operated
@@ -842,8 +835,8 @@ blocks:
   label: View project
   body: View project
 - id: BLOCK254
-  label: '05'
-  body: '05'
+  label: '06'
+  body: '06'
 - id: BLOCK255
   label: Built / deployed
   body: Built / deployed
@@ -914,8 +907,8 @@ blocks:
   label: View project
   body: View project
 - id: BLOCK278
-  label: '06'
-  body: '06'
+  label: '02'
+  body: '02'
 - id: BLOCK279
   label: Built / accepted baseline
   body: Built / accepted baseline
