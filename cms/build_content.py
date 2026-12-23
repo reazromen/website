@@ -296,7 +296,7 @@ def finalize(raw,url,nav,entry=None,tax=None):
             '@id': 'https://reazromen.com/#website',
             'name': 'Reaz Romen',
             'url': 'https://reazromen.com/',
-            'description': 'Systems engineering across Linux infrastructure, SIP/RTP and VoIP, embedded systems, cloud infrastructure, networking and observability.',
+            'description': 'Edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems engineering.',
             'publisher': {'@id': 'https://reazromen.com/author/reaz-romen.html#person'}
         },
         '/about.html': {
@@ -305,8 +305,8 @@ def finalize(raw,url,nav,entry=None,tax=None):
             '@id': 'https://reazromen.com/author/reaz-romen.html#person',
             'name': 'Reaz Romen',
             'url': 'https://reazromen.com/author/reaz-romen.html',
-            'jobTitle': 'Systems Engineer and Technical Author',
-            'description': 'Systems engineer working across Linux infrastructure, SIP/RTP and VoIP, embedded systems, cloud infrastructure, networking and observability.',
+            'jobTitle': 'Systems Engineer, FINGEEN Founder and Technical Author',
+            'description': 'Systems engineer and FINGEEN founder focused on edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems.',
             'sameAs': [
                 'https://www.linkedin.com/in/reaz-romen',
                 'https://github.com/reazromen',
@@ -398,8 +398,8 @@ def finalize(raw,url,nav,entry=None,tax=None):
             '@id':'https://reazromen.com/author/reaz-romen.html#person',
             'name':'Reaz Romen',
             'url':'https://reazromen.com/author/reaz-romen.html',
-            'jobTitle':'Systems Engineer & Technical Author',
-            'description':'Systems engineer working across embedded devices, networks, real-time communications, backend systems, Linux infrastructure, observability, and operational tooling.',
+            'jobTitle':'Systems Engineer, FINGEEN Founder & Technical Author',
+            'description':'Systems engineer and FINGEEN founder focused on edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems.',
             'sameAs':[
                 'https://reazromen.com/',
                 'https://www.linkedin.com/in/reaz-romen',
@@ -422,7 +422,7 @@ def finalize(raw,url,nav,entry=None,tax=None):
             '@id':'https://reazromen.com/#website',
             'name':'Reaz Romen',
             'url':'https://reazromen.com/',
-            'description':'Systems engineering across embedded devices, real-time communications, Linux infrastructure, networking and observability.',
+            'description':'Edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems engineering.',
             'author':{'@id':'https://reazromen.com/author/reaz-romen.html#person'}
         }
         node=s.new_tag('script',type='application/ld+json')

@@ -1,6 +1,6 @@
-title: I’m Reaz Romen. I work at the seams between systems.
-browser_title: About Reaz Romen — Systems Engineer
-description: "About Reaz Romen: IoT and embedded systems, VoIP, FreeSWITCH, Asterisk, Linux, Docker, Kubernetes, technical writing and research."
+title: I build connected systems that can sense, communicate and respond.
+browser_title: About Reaz Romen — Edge Robotics, IoT Intelligence & Security
+description: Reaz Romen — systems engineer and founder of FINGEEN, focused on edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems.
 url: /about.html
 draft: false
 blocks:
@@ -8,14 +8,14 @@ blocks:
   label: REAZ ROMEN / ABOUT
   body: REAZ ROMEN / ABOUT
 - id: BLOCK1
-  label: I’m Reaz Romen. I work at the seams between systems.
-  body: I’m Reaz Romen. I work at the seams between systems.
+  label: I build connected systems that can sense, communicate and respond.
+  body: I build connected systems that can sense, communicate and respond.
 - id: BLOCK2
-  label: "I work across IoT, embedded systems, VoIP, telecommunications and Linux infrastructure."
-  body: "I work across IoT, embedded systems, VoIP, telecommunications and Linux infrastructure. I also research and write about technology, engineering, science and the systems behind them. I’m most useful when a product crosses several layers and the problem does not belong cleanly to one team or one tool."
+  label: I’m Reaz Romen, a systems engineer and founder of FINGEEN. My current focus is edge robotics, IoT de
+  body: I’m Reaz Romen, a systems engineer and founder of FINGEEN. My current focus is edge robotics, IoT device intelligence and embedded security, grounded in firmware, real-time communications and resilient cloud-edge infrastructure.
 - id: BLOCK3
-  label: "ESP32 firmware and audio, SIP/RTP call paths, FreeSWITCH, Docker, Kubernetes and observability."
-  body: "A lot of my work is hands-on: ESP32-S3 firmware and audio, SIP/RTP call paths, Asterisk and FreeSWITCH, Linux services, Docker and Kubernetes, observability, ingress and the glue between them. The symptom often appears in one layer while the root cause lives somewhere else."
+  label: 'My work spans ESP32-S3 firmware, real-time audio, SIP/RTP, FreeSWITCH, Asterisk, wireless networks, '
+  body: My work spans ESP32-S3 firmware, real-time audio, SIP/RTP, FreeSWITCH, Asterisk, wireless networks, Linux, Docker and Kubernetes. I follow the data path from physical sensors and device firmware to network protocols, backend services and production infrastructure.
 - id: BLOCK4
   label: I prefer evidence over guesswork. I use serial logs, packet captures, timing
     measurements, metr
@@ -24,29 +24,29 @@ blocks:
     working states before changing them, and I document the path so the system can
     be understood again later.
 - id: BLOCK5
-  label: "IoT and embedded devices, VoIP systems, infrastructure and technical writing."
-  body: "IoT and embedded devices, VoIP systems, Linux infrastructure and technical writing."
+  label: Edge robotics, embedded devices, device intelligence and secure connected systems.
+  body: Edge robotics, embedded devices, device intelligence and secure connected systems.
 - id: BLOCK6
-  label: "SIP/RTP, FreeSWITCH, Asterisk, Docker, Kubernetes, logs, metrics and repeatable tests."
-  body: "SIP/RTP, FreeSWITCH, Asterisk, Docker, Kubernetes, logs, metrics, controlled changes and repeatable tests."
+  label: Firmware logs, packet captures, timing measurements, metrics, controlled changes and repeatable test
+  body: Firmware logs, packet captures, timing measurements, metrics, controlled changes and repeatable tests.
 - id: BLOCK7
-  label: "Problems spanning device, network, media, service and infrastructure boundaries."
-  body: "Problems spanning device, network, media, service and infrastructure boundaries."
+  label: Problems spanning physical devices, intelligence, trust boundaries and cloud-edge infrastructure.
+  body: Problems spanning physical devices, intelligence, trust boundaries and cloud-edge infrastructure.
 - id: BLOCK8
-  label: "I work across four connected areas."
-  body: "I work across four connected areas."
+  label: Four connected engineering directions.
+  body: Four connected engineering directions.
 - id: BLOCK9
-  label: "Connected products rarely fail according to an org chart."
-  body: "Connected products rarely fail according to an org chart. Firmware timing can surface as audio quality. SIP can succeed while RTP fails. A container can be running while its service remains unusable. I follow the actual data path until the failure makes sense."
+  label: A connected system is more than its model or firmware. It must handle intermittent connectivity, tim
+  body: A connected system is more than its model or firmware. It must handle intermittent connectivity, timing, device identity, updates and recovery. I am developing deeper expertise in the security of those boundaries.
 - id: BLOCK10
-  label: "IoT & Embedded Systems: ESP32-S3, ESP-IDF/ADF, audio codecs, connectivity, provisioning, OTA and board bring-up."
-  body: "**IoT & Embedded Systems:** ESP32-S3, ESP-IDF/ADF, audio codecs, I2S/I2C, connectivity, provisioning, OTA, controls and board bring-up."
+  label: '**Edge Robotics & Embedded Systems:** ESP32-S3, ESP-IDF/ADF, sensors, audio codecs, device control a'
+  body: '**Edge Robotics & Embedded Systems:** ESP32-S3, ESP-IDF/ADF, sensors, audio codecs, device control and physical prototypes.'
 - id: BLOCK11
-  label: "VoIP & Real-Time Communications: SIP, SDP, RTP, Asterisk, FreeSWITCH, OpenSIPS, Drachtio, PBX and media-path debugging."
-  body: "**VoIP & Real-Time Communications:** SIP, SDP, RTP, Asterisk, FreeSWITCH, OpenSIPS, Drachtio, PBX, SIP trunks, routing and media-path debugging."
+  label: '**IoT Device Intelligence & Security:** local inference experiments, sensing, device identity, authe'
+  body: '**IoT Device Intelligence & Security:** local inference experiments, sensing, device identity, authenticated transport, firmware integrity and OTA.'
 - id: BLOCK12
-  label: "Linux, Containers & Infrastructure: Linux, Docker, Kubernetes, ingress, observability, health, logging and recovery."
-  body: "**Linux, Containers & Infrastructure:** Linux, Docker, Kubernetes, ingress, observability, service health, logging, dependencies and recovery."
+  label: '**Cloud-Edge & Real-Time Communications:** Linux, Docker, Kubernetes, SIP/RTP, FreeSWITCH, Asterisk,'
+  body: '**Cloud-Edge & Real-Time Communications:** Linux, Docker, Kubernetes, SIP/RTP, FreeSWITCH, Asterisk, networking and observability.'
 - id: BLOCK13
   label: Frame the system
   body: Frame the system
@@ -86,29 +86,29 @@ blocks:
   body: Document architecture, verification and recovery so the system is easier to
     operate after the fix.
 - id: BLOCK23
-  label: "IoT & Embedded Systems"
-  body: "IoT & Embedded Systems"
+  label: Edge Robotics & Embedded Systems
+  body: Edge Robotics & Embedded Systems
 - id: BLOCK24
-  label: "Connected-device development from ESP32 firmware and hardware interfaces to connectivity, provisioning, telemetry and OTA lifecycle."
-  body: "Connected-device development from ESP32 firmware and hardware interfaces to connectivity, provisioning, telemetry and OTA lifecycle."
+  label: Connected devices, firmware, hardware interfaces, sensors, real-time audio and physical prototypes.
+  body: Connected devices, firmware, hardware interfaces, sensors, real-time audio and physical prototypes.
 - id: BLOCK25
-  label: "VoIP & Real-Time Communications"
-  body: "VoIP & Real-Time Communications"
+  label: IoT Device Intelligence
+  body: IoT Device Intelligence
 - id: BLOCK26
-  label: "SIP/RTP systems from endpoint behavior through PBX, SIP trunking, routing and media paths, including failures that only appear during real calls."
-  body: "SIP/RTP systems from endpoint behavior through PBX, SIP trunking, routing and media paths, including failures that only appear during real calls."
+  label: Embedded inference experiments, RF sensing, voice interaction and research into offline-first behavi
+  body: Embedded inference experiments, RF sensing, voice interaction and research into offline-first behavior.
 - id: BLOCK27
-  label: "Linux, Containers & Infrastructure"
-  body: "Linux, Containers & Infrastructure"
+  label: Embedded & IoT Security
+  body: Embedded & IoT Security
 - id: BLOCK28
-  label: "Linux services and containerized workloads with Docker and Kubernetes, supported by clear ingress, health checks, observability and recovery paths."
-  body: "Linux services and containerized workloads with Docker and Kubernetes, supported by clear ingress, health checks, observability and recovery paths."
+  label: Device identity, authenticated communication, firmware integrity, safe updates and threat modeling a
+  body: Device identity, authenticated communication, firmware integrity, safe updates and threat modeling are my current security focus.
 - id: BLOCK29
-  label: "Technical Writing & Research"
-  body: "Technical Writing & Research"
+  label: Cloud-Edge Systems & Real-Time Communications
+  body: Cloud-Edge Systems & Real-Time Communications
 - id: BLOCK30
-  label: "Research, technical explainers, system documentation and evidence-based writing about engineering, science and technology."
-  body: "Research, technical explainers, system documentation and evidence-based writing about engineering, science and technology."
+  label: Linux, container orchestration, SIP/RTP, WebRTC, observability, service recovery and technical resea
+  body: Linux, container orchestration, SIP/RTP, WebRTC, observability, service recovery and technical research.
 - id: BLOCK31
   label: A FEW THINGS I CARE ABOUT
   body: A FEW THINGS I CARE ABOUT
@@ -131,10 +131,8 @@ blocks:
   label: THE SHORT VERSION
   body: THE SHORT VERSION
 - id: BLOCK38
-  label: If you want to understand the kind of problems that means in practice, the
-    case studies are the
-  body: If you want to understand the kind of problems that means in practice, the
-    case studies are the best place to start.
+  label: At [FINGEEN](https://fingeen.com/), I explore how these disciplines meet in physical products and on
+  body: At [FINGEEN](https://fingeen.com/), I explore how these disciplines meet in physical products and ongoing robotics and IoT prototypes. I document the evidence, trade-offs and failures in my case studies and writing.
 - id: BLOCK39
   label: WHAT I BUILD
   body: WHAT I BUILD

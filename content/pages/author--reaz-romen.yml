@@ -1,7 +1,6 @@
 title: Reaz Romen
-browser_title: Reaz Romen — Author — Reaz Romen — Systems Engineering
-description: Systems engineering across embedded firmware, real-time communications,
-  Linux infrastructure, networking and observability.
+browser_title: Reaz Romen — Systems Engineer & FINGEEN Founder
+description: Reaz Romen — systems engineer and founder of FINGEEN, focused on edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems.
 url: /author/reaz-romen.html
 draft: false
 blocks:
@@ -12,16 +11,14 @@ blocks:
   label: Reaz Romen
   body: Reaz Romen
 - id: BLOCK2
-  label: Systems engineer working across embedded devices, networks, real-time communications,
-    backend s
-  body: Systems engineer working across embedded devices, networks, real-time communications,
-    backend systems, Linux infrastructure, observability, and operational tooling.
+  label: I’m Reaz Romen, a systems engineer and founder of FINGEEN. My current focus is edge robotics, IoT de
+  body: I’m Reaz Romen, a systems engineer and founder of FINGEEN. My current focus is edge robotics, IoT device intelligence and embedded security, grounded in firmware, real-time communications and resilient cloud-edge infrastructure.
 - id: BLOCK3
   label: Articles by Reaz Romen
   body: Articles by Reaz Romen
 - id: BLOCK4
-  label: Systems Engineer & Technical Author
-  body: Systems Engineer & Technical Author
+  label: Systems Engineer · FINGEEN Founder · Technical Author
+  body: Systems Engineer · FINGEEN Founder · Technical Author
 - id: BLOCK5
   label: ✓ Site verified
   body: ✓ Site verified

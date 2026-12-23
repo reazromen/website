@@ -1,50 +1,30 @@
 title: Homepage
-browser_title: Reaz Romen — Systems Architect
-description: Reaz Romen — systems architect working across Linux, telecom, embedded
-  devices, cloud infrastructure, RF and resilient communication systems.
+browser_title: Reaz Romen — Edge Robotics, IoT Intelligence & Security
+description: Reaz Romen — systems engineer and founder of FINGEEN, focused on edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems.
 url: /index.html
 draft: false
 blocks:
 - id: BLOCK0
-  label: Good day. I’m Reaz Romen, a systems architect working across communication
-    systems, embedded de
-  body: Good day. I’m Reaz Romen, a systems architect working across communication
-    systems, embedded devices, and cloud infrastructure.
+  label: Good day. I’m Reaz Romen. I build connected systems, with a growing focus on edge robotics, IoT
+  body: Good day. I’m Reaz Romen. I build connected systems, with a growing focus on edge robotics, IoT device intelligence and security.
 - id: BLOCK1
-  label: 'Most of my work lives around Linux and telecom: SIP/RTP, WebRTC, FreeSWITCH,
-    signaling and medi'
-  body: 'Most of my work lives around Linux and telecom: SIP/RTP, WebRTC, FreeSWITCH,
-    signaling and media flows, enterprise dialers, Kubernetes, and AI telephony systems.
-    I like following the whole path—from an endpoint and signaling exchange to media,
-    routing, backend services, infrastructure, and observability.'
+  label: 'I want machines to sense their surroundings, make decisions close to the hardware, communicate '
+  body: I want machines to sense their surroundings, make decisions close to the hardware, communicate reliably and keep working when connectivity fails. My background in ESP32 firmware, real-time audio, wireless networking, Linux, VoIP and cloud infrastructure gives me a way to work across those boundaries.
 - id: BLOCK2
-  label: I also work closer to the hardware with ESP32 firmware, real-time audio,
-    OTA, device fleets, an
-  body: I also work closer to the hardware with ESP32 firmware, real-time audio, OTA,
-    device fleets, and distributed systems. I’m a strong believer in Linux adoption
-    and in systems you can inspect, trace, debug, and actually understand.
+  label: 'I’m developing deeper expertise in embedded and IoT security: device identity, secure firmware '
+  body: 'I’m developing deeper expertise in embedded and IoT security: device identity, secure firmware updates, authenticated communication, threat modeling and resilient fleet operations. I care about what happens when a device loses power, a network fails or an update goes wrong—not just when the demo works.'
 - id: BLOCK3
-  label: I read a lot, and Carl Sagan has probably influenced me more than any other
-    writer. That curios
-  body: I read a lot, and Carl Sagan has probably influenced me more than any other
-    writer. That curiosity about how things work is part of what pulled me toward
-    Linux and open systems in the first place.
+  label: I started [FINGEEN](https://fingeen.com/) as a place to turn research and engineering experimen
+  body: I started [FINGEEN](https://fingeen.com/) as a place to turn research and engineering experiments into physical products. Current work explores connected robots, voice-enabled devices, shared intelligence services and practical IoT systems. These are ongoing experiments and prototypes, not claims of finished or certified products.
 - id: BLOCK4
-  label: Lately I’ve been going further down the stack into RF and satellite signals,
-    Wi-Fi CSI, wireles
-  body: Lately I’ve been going further down the stack into RF and satellite signals,
-    Wi-Fi CSI, wireless PHY behavior, propagation, and Doppler. I’m also exploring
-    coastal climate intelligence using satellite, hydrological, and environmental
-    data.
+  label: Beyond the lab, I’m interested in RF and satellite signals, Wi-Fi CSI, propagation, coastal cli
+  body: Beyond the lab, I’m interested in RF and satellite signals, Wi-Fi CSI, propagation, coastal climate intelligence and low-bandwidth networking with Reticulum and LoRa.
 - id: BLOCK5
-  label: For fun, I’m experimenting with Reticulum over LoRa—low-bandwidth networking
-    and resilient comm
-  body: For fun, I’m experimenting with Reticulum over LoRa—low-bandwidth networking
-    and resilient communication without assuming normal Internet infrastructure is
-    always there.
+  label: I read widely, and Carl Sagan’s curiosity about the natural world has shaped how I approach eng
+  body: 'I read widely, and Carl Sagan’s curiosity about the natural world has shaped how I approach engineering: understand the system, question assumptions and share what the evidence actually shows.'
 - id: BLOCK6
-  label: Selected work
-  body: Selected work
+  label: Selected engineering work
+  body: Selected engineering work
 - id: BLOCK7
   label: Browse the complete work index
   body: '[Browse the complete work index](/portfolio.html)'
@@ -55,16 +35,14 @@ blocks:
   label: Read all writing
   body: '[Read all writing](/writing.html)'
 - id: BLOCK10
-  label: Areas I work across
-  body: Areas I work across
+  label: Current engineering focus
+  body: Current engineering focus
 - id: BLOCK11
-  label: About
-  body: About
+  label: About & interests
+  body: About & interests
 - id: BLOCK12
-  label: 'This is my personal engineering space: systems I''ve built, the failures
-    behind them, implementa'
-  body: 'This is my personal engineering space: systems I''ve built, the failures
-    behind them, implementation notes, and writing from the work itself.'
+  label: 'This is my personal engineering space: the systems I build, the things that fail, the evidence '
+  body: 'This is my personal engineering space: the systems I build, the things that fail, the evidence behind technical decisions and the lessons I learn along the way. I prefer open systems, mature research and reusable implementations over reinventing what already works.'
 - id: BLOCK13
   label: Hardware
   body: Hardware
@@ -72,17 +50,17 @@ blocks:
   label: Firmware
   body: Firmware
 - id: BLOCK15
-  label: Protocols
-  body: Protocols
+  label: Sensing
+  body: Sensing
 - id: BLOCK16
-  label: Networks
-  body: Networks
+  label: Edge intelligence
+  body: Edge intelligence
 - id: BLOCK17
-  label: Services
-  body: Services
+  label: Secure networks
+  body: Secure networks
 - id: BLOCK18
-  label: Infrastructure
-  body: Infrastructure
+  label: Cloud & fleet
+  body: Cloud & fleet
 - id: BLOCK19
   label: Observability
   body: Observability
@@ -152,31 +130,29 @@ blocks:
   label: '2026-09-18'
   body: '2026-09-18'
 - id: BLOCK41
-  label: Embedded systems
-  body: Embedded systems
+  label: Edge robotics & embedded systems
+  body: Edge robotics & embedded systems
 - id: BLOCK42
-  label: ESP32-S3, firmware, audio codecs, device I/O, provisioning and OTA.
-  body: ESP32-S3, firmware, audio codecs, device I/O, provisioning and OTA.
+  label: Microcontrollers, real-time control, audio, sensors and connected physical prototypes.
+  body: Microcontrollers, real-time control, audio, sensors and connected physical prototypes.
 - id: BLOCK43
-  label: Real-time communications
-  body: Real-time communications
+  label: IoT device intelligence
+  body: IoT device intelligence
 - id: BLOCK44
-  label: SIP, SDP, RTP, PBX infrastructure and media-path debugging.
-  body: SIP, SDP, RTP, PBX infrastructure and media-path debugging.
+  label: On-device inference research, sensor fusion, voice interaction and offline-first behavior.
+  body: On-device inference research, sensor fusion, voice interaction and offline-first behavior.
 - id: BLOCK45
-  label: Infrastructure & platforms
-  body: Infrastructure & platforms
+  label: Embedded & IoT security
+  body: Embedded & IoT security
 - id: BLOCK46
-  label: Linux, containers, service orchestration, ingress and control planes.
-  body: Linux, containers, service orchestration, ingress and control planes.
+  label: Device identity, authenticated transport, firmware integrity, OTA and threat modeling.
+  body: Device identity, authenticated transport, firmware integrity, OTA and threat modeling.
 - id: BLOCK47
-  label: Observability & data
-  body: Observability & data
+  label: Cloud-edge & real-time infrastructure
+  body: Cloud-edge & real-time infrastructure
 - id: BLOCK48
-  label: Metrics, logs, traces, packet evidence, operational dashboards and sensing
-    pipelines.
-  body: Metrics, logs, traces, packet evidence, operational dashboards and sensing
-    pipelines.
+  label: Linux, Kubernetes, SIP/RTP, WebRTC, FreeSWITCH, distributed services and observability.
+  body: Linux, Kubernetes, SIP/RTP, WebRTC, FreeSWITCH, distributed services and observability.
 lists:
 - key: LIST0
   filter:
