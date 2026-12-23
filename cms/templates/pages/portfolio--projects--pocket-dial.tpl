@@ -30,7 +30,7 @@
 </div>
 </div>
 <aside class="product-visual">
-<img alt="Pocket Dial visual" loading="lazy" src="../../static/project-media/pocket-dial.png"/>
+<img alt="Pocket Dial visual" loading="lazy" src="/cdn-cgi/image/width=960,fit=scale-down,format=auto,quality=85,onerror=redirect/static/project-media/pocket-dial.png"/>
 <p>{{RR_BLOCK3}}</p>
 </aside>
 </div>
