@@ -296,7 +296,7 @@ def finalize(raw,url,nav,entry=None,tax=None):
             '@id': 'https://reazromen.com/#website',
             'name': 'Reaz Romen',
             'url': 'https://reazromen.com/',
-            'description': 'Systems engineering across Linux infrastructure, SIP/RTP and VoIP, embedded systems, cloud infrastructure, networking and observability.',
+            'description': 'Edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems engineering.',
             'publisher': {'@id': 'https://reazromen.com/author/reaz-romen.html#person'}
         },
         '/about.html': {
@@ -422,7 +422,7 @@ def finalize(raw,url,nav,entry=None,tax=None):
             '@id':'https://reazromen.com/#website',
             'name':'Reaz Romen',
             'url':'https://reazromen.com/',
-            'description':'Systems engineering across embedded devices, real-time communications, Linux infrastructure, networking and observability.',
+            'description':'Edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems engineering.',
             'author':{'@id':'https://reazromen.com/author/reaz-romen.html#person'}
         }
         node=s.new_tag('script',type='application/ld+json')

@@ -1,15 +1,15 @@
-title: "Reaz Romen — Systems Architect"
-meta_description: "Reaz Romen — systems architect working across Linux, telecom, embedded devices, cloud infrastructure, RF and resilient communication systems."
+title: Reaz Romen — Edge Robotics, IoT Intelligence & Security
+meta_description: Reaz Romen — systems engineer and founder of FINGEEN, focused on edge robotics, IoT device intelligence, embedded security and resilient cloud-edge systems.
 hero_before_path:
-  - "Good day. I’m Reaz Romen, a systems architect working across communication systems, embedded devices, and cloud infrastructure."
-  - "Most of my work lives around Linux and telecom: SIP/RTP, WebRTC, FreeSWITCH, signaling and media flows, enterprise dialers, Kubernetes, and AI telephony systems. I like following the whole path—from an endpoint and signaling exchange to media, routing, backend services, infrastructure, and observability."
-  - "I also work closer to the hardware with ESP32 firmware, real-time audio, OTA, device fleets, and distributed systems. I’m a strong believer in Linux adoption and in systems you can inspect, trace, debug, and actually understand."
+- Good day. I’m Reaz Romen. I build connected systems, with a growing focus on edge robotics, IoT device intelligence and security.
+- I want machines to sense their surroundings, make decisions close to the hardware, communicate reliably and keep working when connectivity fails. My background in ESP32 firmware, real-time audio, wireless networking, Linux, VoIP and cloud infrastructure gives me a way to work across those boundaries.
+- 'I’m developing deeper expertise in embedded and IoT security: device identity, secure firmware updates, authenticated communication, threat modeling and resilient fleet operations. I care about what happens when a device loses power, a network fails or an update goes wrong—not just when the demo works.'
 hero_after_path:
-  - "I read a lot, and Carl Sagan has probably influenced me more than any other writer. That curiosity about how things work is part of what pulled me toward Linux and open systems in the first place."
-  - "Lately I’ve been going further down the stack into RF and satellite signals, Wi-Fi CSI, wireless PHY behavior, propagation, and Doppler. I’m also exploring coastal climate intelligence using satellite, hydrological, and environmental data."
-  - "For fun, I’m experimenting with Reticulum over LoRa—low-bandwidth networking and resilient communication without assuming normal Internet infrastructure is always there."
-selected_work_heading: "Selected work"
-recent_writing_heading: "Recent writing"
-areas_heading: "Areas I work across"
-about_heading: "About"
-about_text: "This is my personal engineering space: systems I've built, the failures behind them, implementation notes, and writing from the work itself."
+- I started [FINGEEN](https://fingeen.com/) as a place to turn research and engineering experiments into physical products. Current work explores connected robots, voice-enabled devices, shared intelligence services and practical IoT systems. These are ongoing experiments and prototypes, not claims of finished or certified products.
+- Beyond the lab, I’m interested in RF and satellite signals, Wi-Fi CSI, propagation, coastal climate intelligence and low-bandwidth networking with Reticulum and LoRa.
+- 'I read widely, and Carl Sagan’s curiosity about the natural world has shaped how I approach engineering: understand the system, question assumptions and share what the evidence actually shows.'
+selected_work_heading: Selected engineering work
+recent_writing_heading: Recent writing
+areas_heading: Current engineering focus
+about_heading: About & interests
+about_text: 'This is my personal engineering space: the systems I build, the things that fail, the evidence behind technical decisions and the lessons I learn along the way. I prefer open systems, mature research and reusable implementations over reinventing what already works.'
