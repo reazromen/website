@@ -14,6 +14,9 @@ main:
 - label: Learn
   href: https://learn.reazromen.com/course.html
   enabled: true
+- label: Research
+  href: /research.html
+  enabled: true
 - label: Perspectives
   href: /perspectives.html
   enabled: true

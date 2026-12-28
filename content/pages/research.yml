@@ -1,0 +1,26 @@
+title: Research
+browser_title: Research — Reaz Romen
+description: Independent research, technical working papers and field evaluation frameworks.
+url: /research.html
+draft: false
+body: 'Independent research by Reaz Romen, focused on affordable, secure and locally
+  operated intelligent systems.
+
+
+  ## Building Intelligence — Research Series
+
+
+  Seven linked working papers explore building operating systems, energy analytics,
+  water management, hybrid communications, private edge computing, privacy-conscious
+  computer vision and operational resilience. Each article distinguishes published
+  evidence from proposed designs and includes a field-evaluation plan.
+
+
+  These are preliminary independent literature syntheses and technical proposals,
+  not peer-reviewed publications or reports of completed original experiments. Source
+  references are included in each article.'
+lists:
+- key: BUILDING_RESEARCH
+  filter:
+    topic: building-intelligence
+  style: cards
