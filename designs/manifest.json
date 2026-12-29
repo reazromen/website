@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "01-switchboard",
+    "title": "Switchboard Manual",
+    "summary": "Telephony-era instrument manual; cream, signal red, ruled technical typography.",
+    "palette": [
+      "#ECE8D8",
+      "#242B2B",
+      "#B52B25"
+    ]
+  },
+  {
+    "slug": "02-swiss",
+    "title": "Swiss Signal",
+    "summary": "International Typographic Style; asymmetrical grid, ultramarine and oversize type.",
+    "palette": [
+      "#F4F5F2",
+      "#17191C",
+      "#163ACB"
+    ]
+  },
+  {
+    "slug": "03-atlas",
+    "title": "Architecture Atlas",
+    "summary": "Blueprint atlas; navy, icy blue, diagram-led editorial composition.",
+    "palette": [
+      "#10273B",
+      "#C5E0F1",
+      "#E5A84F"
+    ]
+  },
+  {
+    "slug": "04-fieldnotes",
+    "title": "Field Notes",
+    "summary": "Research notebook; warm paper, ink green, annotated specimens and serif.",
+    "palette": [
+      "#EEEADB",
+      "#253D32",
+      "#8E542F"
+    ]
+  },
+  {
+    "slug": "05-foundry",
+    "title": "Foundry",
+    "summary": "Industrial fabrication identity; deep graphite, hot copper, image-driven composition.",
+    "palette": [
+      "#202124",
+      "#F3E9D8",
+      "#FFAB69"
+    ]
+  },
+  {
+    "slug": "06-signal",
+    "title": "Signal Journal",
+    "summary": "Science-publication layout; ink, violet, warm white, waveform as graphic lead.",
+    "palette": [
+      "#F6F5F0",
+      "#28213A",
+      "#6047A7"
+    ]
+  },
+  {
+    "slug": "07-poster",
+    "title": "Constructivist Poster",
+    "summary": "Graphic poster; black, lemon yellow, sharp geometry and strong hierarchy.",
+    "palette": [
+      "#EDEBDB",
+      "#141414",
+      "#E9C52C"
+    ]
+  },
+  {
+    "slug": "08-observatory",
+    "title": "Orbital Observatory",
+    "summary": "Cosmological research aesthetic; midnight ink, pale starlight, coral.",
+    "palette": [
+      "#141721",
+      "#E3E7F2",
+      "#F3A88F"
+    ]
+  },
+  {
+    "slug": "09-gallery",
+    "title": "Object Gallery",
+    "summary": "Museum-like portfolio; warm white, olive accents and large project photographs.",
+    "palette": [
+      "#F9F8F3",
+      "#282B22",
+      "#53613C"
+    ]
+  },
+  {
+    "slug": "10-lab",
+    "title": "Modular Laboratory",
+    "summary": "Modern maker lab; cream, orange and modular asymmetric composition.",
+    "palette": [
+      "#E8E7E2",
+      "#252D35",
+      "#B94B18"
+    ]
+  }
+]
