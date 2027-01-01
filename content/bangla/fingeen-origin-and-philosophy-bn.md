@@ -31,3 +31,5 @@ tags:
 [Read in English](/posts/fingeen-origin-and-philosophy.html)
 
 [দ্বিতীয় পর্ব: প্রোডাক্ট ও পরীক্ষা-নিরীক্ষা](/posts/fingeen-products-and-experiments-bn.html)
+
+[পাঁচ পর্বের সব লেখা](/posts/fingeen-editorial-master-index-bn.html)

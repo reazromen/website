@@ -30,3 +30,5 @@ tags:
 - FG-040: [বাংলাদেশে কি কিছু বানানোর সংস্কৃতি আরও বড় হতে পারে?](/posts/fingeen-phase-4-040-bangladesh-nation-of-makers-bn.html)
 
 [Read in English](/posts/fingeen-people-education-manufacturing.html) · [তৃতীয় পর্ব: বিজ্ঞান ও প্রকৌশল](/posts/fingeen-science-and-engineering-bn.html)
+
+[পাঁচ পর্বের সব লেখা](/posts/fingeen-editorial-master-index-bn.html)
