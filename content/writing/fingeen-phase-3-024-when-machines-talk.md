@@ -27,12 +27,6 @@ In BYOS, device identity, permission to issue commands and a way to verify physi
 
 In a proposed two-node lab, attach a sequence number to each message and record when it arrives. Introduce an intentional disconnection, then reconnect and compare delivered messages with the sender log. Distinguish confirmation of receipt from successful execution of the intended action.
 
-## Further reading and references
-
-- [OASIS MQTT 5.0](https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html)
-- [Espressif ESP-NOW](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/network/esp_now.html)
-- [Microchip: BLE introduction](https://developerhelp.microchip.com/xwiki/bin/view/applications/ble/introduction/)
-
 [বাংলায় পড়ুন](/posts/fingeen-phase-3-024-when-machines-talk-bn.html) · [All articles in Phase 03](/posts/fingeen-science-and-engineering.html)
 
 [Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

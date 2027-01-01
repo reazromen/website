@@ -25,9 +25,7 @@ The target is not human-like consciousness in everyday objects. It is context-aw
 
 ## Proposed validation
 
-Before introducing a learned model, define the action, expected inputs, error cost and fallback. Compare the model with a simpler rule on the same test data. NIST's AI Risk Management Framework offers a reference for deciding whether an AI system is appropriate and documenting risks throughout its lifecycle.
-
-- [NIST AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)
+Before introducing a learned model, define the action, expected inputs, error cost and fallback. Compare the model with a simpler rule on the same test data. Record the risks and revisit them when the model or operating conditions change.
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-5-042-iot-that-understands-things-bn.html) · [Phase 05 index](/posts/fingeen-the-future.html)
 

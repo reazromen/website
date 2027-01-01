@@ -25,9 +25,7 @@ A future digital-to-physical workflow could connect design, quotation, fabricati
 
 ## Proposed validation
 
-A proposed first production trial is to fabricate a small geometry coupon rather than a complete product. Compare the drawing and actual dimensions, record setup time, rejects and material cost, then revise the design. The Fab Lab network illustrates how shared fabrication knowledge can support learning across different workshops.
-
-- [Fab Foundation: Global Community](https://fabfoundation.org/global-community/)
+A proposed first production trial is to fabricate a small geometry coupon rather than a complete product. Compare the drawing and actual dimensions, record setup time, rejects and material cost, then revise the design.
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-5-044-factory-begins-in-browser-bn.html) · [Phase 05 index](/posts/fingeen-the-future.html)
 

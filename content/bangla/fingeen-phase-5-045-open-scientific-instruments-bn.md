@@ -25,9 +25,7 @@ tags:
 
 ## কীভাবে পরীক্ষা করা যায়
 
-একটা পরিমাপ বেছে নিয়ন্ত্রিত অবস্থায় উপযুক্ত রেফারেন্স যন্ত্রের সঙ্গে বারবার পাওয়া মান তুলনা করব। রেফারেন্স, সেন্সরের রিভিশন, ইউনিট আর পরিবেশ লিখে রাখব। কতটা ওঠানামা করছে সেটা দেখে তারপর কোন সীমার মধ্যে কাজে লাগবে ঠিক করব। আবহাওয়া নিয়ে কাজের ক্ষেত্রে পর্যবেক্ষণের পদ্ধতি আর পরিমাপের মানের গুরুত্ব বোঝার জন্য WMO-এর যন্ত্রপাতির গাইড দেখা যায়।
-
-- [WMO Guide to Instruments and Methods of Observation](https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/instruments-and-methods-of-observation-programme-imop/guide-instruments-and-methods-of-observation-wmo-no-8)
+একটা পরিমাপ বেছে নিয়ন্ত্রিত অবস্থায় উপযুক্ত রেফারেন্স যন্ত্রের সঙ্গে বারবার পাওয়া মান তুলনা করব। রেফারেন্স, সেন্সরের রিভিশন, ইউনিট আর পরিবেশ লিখে রাখব। কতটা ওঠানামা করছে সেটা দেখে তারপর কোন সীমার মধ্যে কাজে লাগবে ঠিক করব।
 
 [Read in English](/posts/fingeen-phase-5-045-open-scientific-instruments.html) · [পঞ্চম পর্বের সব লেখা](/posts/fingeen-the-future-bn.html)
 

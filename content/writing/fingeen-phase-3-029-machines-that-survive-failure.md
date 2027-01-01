@@ -26,10 +26,6 @@ FINGEEN's intended release process includes recovery tests with a deliberately f
 
 In a test environment rather than a customer device, interrupt an update and verify that the previously working firmware remains bootable. Record firmware versions, recovery time and the actual result of a functional test after reboot. A successful file transfer alone does not prove rollback works.
 
-## Further reading and references
-
-- [Espressif ESP-IDF OTA documentation](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/system/ota.html)
-
 [বাংলায় পড়ুন](/posts/fingeen-phase-3-029-machines-that-survive-failure-bn.html) · [All articles in Phase 03](/posts/fingeen-science-and-engineering.html)
 
 [Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

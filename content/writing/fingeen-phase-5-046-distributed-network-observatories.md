@@ -27,8 +27,6 @@ The first step would be a small comparison experiment using calibrated reference
 
 Place two instruments together before distributing them to different sites and compare their readings over the same interval. Record missing values and time synchronization errors. If the devices disagree when placed together, differences after deployment cannot simply be attributed to the environment.
 
-- [WMO observation methods and quality guidance](https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/instruments-and-methods-of-observation-programme-imop/guide-instruments-and-methods-of-observation-wmo-no-8)
-
 [বাংলায় পড়ুন](/posts/fingeen-phase-5-046-distributed-network-observatories-bn.html) · [Phase 05 index](/posts/fingeen-the-future.html)
 
 [Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

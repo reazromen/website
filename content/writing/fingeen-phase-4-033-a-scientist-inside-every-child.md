@@ -23,8 +23,6 @@ The role of an educator is to provide enough structure for a fair comparison and
 
 FINGEEN's little-scientist direction should welcome different interests and abilities. We want to create opportunities to observe, measure, draw, explain and build safely, not rank children by how quickly they assemble a device.
 
-[Further reading](https://www.nationalacademies.org/read/24783/chapter/3)
-
 [বাংলায় পড়ুন](/posts/fingeen-phase-4-033-a-scientist-inside-every-child-bn.html) · [Phase 04 index](/posts/fingeen-people-education-manufacturing.html)
 
 [Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

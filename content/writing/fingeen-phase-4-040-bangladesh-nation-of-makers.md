@@ -19,11 +19,9 @@ tags:
 
 A useful starting point is a small, documented project that addresses a familiar problem. A student can learn from it, a designer can improve it and a workshop can examine whether its parts are manufacturable. Each contribution needs recognition and clear expectations.
 
-International fabrication communities demonstrate one way to share equipment and knowledge. Bangladesh has its own economic, educational and infrastructure constraints; importing a model without examining them would not establish that it works here.
+We want to explore sharing equipment and knowledge in a way that fits Bangladesh's economic, educational and infrastructure constraints.
 
 FINGEEN can contribute by publishing understandable experiments, exploring repairable products and testing fair collaboration with adult makers. We can begin with a few concrete results rather than promise a national transformation. The larger question remains an invitation to work together and learn.
-
-[Further reading](https://fabfoundation.org/global-community/)
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-4-040-bangladesh-nation-of-makers-bn.html) · [Phase 04 index](/posts/fingeen-people-education-manufacturing.html)
 

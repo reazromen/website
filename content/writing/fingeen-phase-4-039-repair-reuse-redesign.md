@@ -20,9 +20,7 @@ A modular device can be easier to investigate when a part fails, if it has docum
 
 POKO and NAKE are opportunities to explore that trade-off. We want to document safe service procedures and distinguish user-replaceable parts from components that need a trained repairer. Batteries and electrical hazards require particular care.
 
-The European Union's right-to-repair initiative is an example of a policy direction that encourages repair. It is not a statement of Bangladesh law. Our own goal is to measure repair time, parts availability and cost before making product claims.
-
-[Further reading](https://commission.europa.eu/news-and-media/news/right-repair-new-consumer-rights-easy-and-attractive-repairs-2026-07-31_en)
+Our own goal is to measure repair time, parts availability and cost before making product claims.
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-4-039-repair-reuse-redesign-bn.html) · [Phase 04 index](/posts/fingeen-people-education-manufacturing.html)
 

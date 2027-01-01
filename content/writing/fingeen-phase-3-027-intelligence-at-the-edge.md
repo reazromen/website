@@ -27,12 +27,6 @@ Edge processing can reduce the need to transmit raw data and keep some functions
 
 A useful comparison would run a fixed-rule classifier and a small model on the same held-out sensor samples. Record false alarms, missed events, memory use and elapsed inference time. Do not deploy a model simply because it scores well on its training samples.
 
-## Further reading and references
-
-- [Espressif ESP-DL introduction](https://docs.espressif.com/projects/esp-dl/en/latest/introduction/readme.html)
-
-- [NIST AI Risk Management Framework](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)
-
 [বাংলায় পড়ুন](/posts/fingeen-phase-3-027-intelligence-at-the-edge-bn.html) · [All articles in Phase 03](/posts/fingeen-science-and-engineering.html)
 
 [Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

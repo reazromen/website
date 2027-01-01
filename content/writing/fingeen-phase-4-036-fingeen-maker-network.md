@@ -19,11 +19,9 @@ tags:
 
 Suppose one person designs a bracket and another has suitable fabrication equipment. A shared drawing, dimensions, material specification and acceptance criteria can make collaboration possible. The design must be reviewed before manufacturing.
 
-The international Fab Lab community offers an example of fabrication spaces that share knowledge and practices. We can learn from this model without claiming to operate a comparable network today.
+We want to explore shared fabrication resources, with clear responsibilities for each participant. We have not yet established such a network.
 
 Our proposed network needs a small pilot, clear agreements about payment and design rights, quality checks and adult-only paid-work arrangements. Learning participation for children must remain separate from commercial work. The pilot should establish whether coordination actually benefits participants.
-
-[Further reading](https://fabfoundation.org/global-community/)
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-4-036-fingeen-maker-network-bn.html) · [Phase 04 index](/posts/fingeen-people-education-manufacturing.html)
 

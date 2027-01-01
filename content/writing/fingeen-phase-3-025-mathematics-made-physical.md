@@ -27,11 +27,6 @@ The digital pattern can become a laser-cut plate, a sequence of LEDs or a wirefr
 
 A browser experiment can compare equally spaced points with points generated using a golden-angle arrangement. Keep the number of points fixed, change the rule, and inspect the resulting density and spacing. An attractive pattern is not proof that every plant uses the same rule.
 
-## Further reading and references
-
-- [MathWorld: Fibonacci Number](https://mathworld.wolfram.com/FibonacciNumber.html)
-- [MathWorld: Phyllotaxis](https://mathworld.wolfram.com/Phyllotaxis.html)
-
 [বাংলায় পড়ুন](/posts/fingeen-phase-3-025-mathematics-made-physical-bn.html) · [All articles in Phase 03](/posts/fingeen-science-and-engineering.html)
 
 [Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

@@ -25,9 +25,7 @@ Personal robotics could eventually give people useful tools for learning, access
 
 ## Proposed validation
 
-Separate a robot's sensing, decision and actuation functions so that their behavior can be inspected independently. The ROS 2 node model is an example of modular software organization, not a requirement for every small microcontroller. A pilot could begin with a simulated task and move to supervised low-energy hardware only after stop and failure behavior is specified.
-
-- [ROS 2 project documentation: nodes](https://github.com/ros2/ros2_documentation/blob/rolling/source/ROS-Framework/About-Nodes.rst)
+Separate a robot's sensing, decision and actuation functions so that their behavior can be inspected independently. A pilot could begin with a simulated task and move to supervised low-energy hardware only after stop and failure behavior is specified.
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-5-043-future-personal-robotics-bn.html) · [Phase 05 index](/posts/fingeen-the-future.html)
 

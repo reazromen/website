@@ -26,10 +26,6 @@ We should compare the simulation with a small physical sample before ordering a 
 
 For a prototype comparison, hold the mirror spacing fixed and change only the front material. Photograph both samples with the same exposure and ambient light. Record the material specification and the observed visibility of successive reflections. Test heat and electrical protection independently before treating the chosen effect as a product.
 
-## Further reading and references
-
-- [Exploratorium: Look Into Infinity](https://www.exploratorium.edu/snacks/look-into-infinity)
-
 [বাংলায় পড়ুন](/posts/fingeen-phase-3-026-geometry-mirrors-and-light-bn.html) · [All articles in Phase 03](/posts/fingeen-science-and-engineering.html)
 
 [Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

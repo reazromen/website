@@ -21,9 +21,7 @@ An object might need a laser-cut panel, a standard electronic module and a small
 
 The hard part is consistency: drawings need versions, tolerances must match the process, parts need inspection and defects require a response. A prototype made once is not evidence of a repeatable manufacturing process.
 
-Fab Labs illustrate how fabrication knowledge and shared processes can be distributed across locations. NAKE offers a possible starting point for our own small-batch experiment. We need actual supplier quotes, yield measurements and safety checks before deciding whether a design makes economic sense.
-
-[Further reading](https://fabfoundation.org/getting-started/)
+NAKE offers a possible starting point for our own small-batch experiment. We need actual supplier quotes, yield measurements and safety checks before deciding whether a design makes economic sense.
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-4-037-manufacturing-without-giant-factory-bn.html) · [Phase 04 index](/posts/fingeen-people-education-manufacturing.html)
 

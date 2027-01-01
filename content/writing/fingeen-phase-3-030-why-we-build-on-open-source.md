@@ -17,7 +17,7 @@ tags:
 - fingeen-editorial-phase-3
 ---
 
-A messaging broker, operating system or device library can embody years of work by other developers. Building on that work lets a small studio investigate its own product problem rather than rewriting every underlying mechanism. The Open Source Initiative distinguishes open source from code that is merely visible.
+A messaging broker, operating system or device library can embody years of work by other developers. Building on that work lets a small studio investigate its own product problem rather than rewriting every underlying mechanism. Being able to read code is not the same as having permission to reuse it.
 
 Before selecting a dependency, I want to check its license, maintenance activity, compatibility and security history. A commercial product may have redistribution or attribution obligations depending on the license and how the software is used. Public API and dataset terms require separate review.
 
@@ -26,11 +26,6 @@ BYFR and FINGEEN should document what they reuse, which versions were tested and
 ## Proposed validation
 
 Before adopting a dependency, record its upstream repository, license, release version, supported platforms and maintenance status. Keep notices where the license requires them. A reproducible build and a clear replacement plan help us evaluate the cost of reuse beyond the first installation.
-
-## Further reading and references
-
-- [Open Source Initiative FAQ](https://opensource.org/faq)
-- [Open Source Definition](https://opensource.org/osd)
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-3-030-why-we-build-on-open-source-bn.html) · [All articles in Phase 03](/posts/fingeen-science-and-engineering.html)
 

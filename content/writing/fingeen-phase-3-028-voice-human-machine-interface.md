@@ -27,11 +27,6 @@ A voice-enabled device experiment should measure end-to-end response time, behav
 
 For a consenting test participant, use non-sensitive sample audio and measure the intervals from capture to processing and playback. Compare a quiet room with controlled background noise. Track recognition errors and end-to-end delay separately; faster response does not necessarily mean better recognition.
 
-## Further reading and references
-
-- [IETF RFC 3261: SIP](https://www.rfc-editor.org/info/rfc3261/)
-- [IETF RFC 3550: RTP](https://www.rfc-editor.org/info/rfc3550/)
-
 [বাংলায় পড়ুন](/posts/fingeen-phase-3-028-voice-human-machine-interface-bn.html) · [All articles in Phase 03](/posts/fingeen-science-and-engineering.html)
 
 [Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

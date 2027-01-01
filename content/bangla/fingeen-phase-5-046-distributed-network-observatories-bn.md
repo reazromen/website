@@ -27,8 +27,6 @@ tags:
 
 ডিভাইস দুইটা আলাদা জায়গায় দেওয়ার আগে এক জায়গায় রেখে একই সময়ের পরিমাপ তুলনা করব। কোন ডাটা পাওয়া যায় নাই আর সময়ের অমিল আছে কি না লিখব। পাশাপাশি রেখেই দুইটা ভিন্ন মান দিলে পরে আলাদা জায়গায় রাখার পর সব পার্থক্যকে পরিবেশের পরিবর্তন বলা যাবে না।
 
-- [WMO observation methods and quality guidance](https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/instruments-and-methods-of-observation-programme-imop/guide-instruments-and-methods-of-observation-wmo-no-8)
-
 [Read in English](/posts/fingeen-phase-5-046-distributed-network-observatories.html) · [পঞ্চম পর্বের সব লেখা](/posts/fingeen-the-future-bn.html)
 
 [Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

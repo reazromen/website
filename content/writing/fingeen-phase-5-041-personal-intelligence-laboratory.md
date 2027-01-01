@@ -25,9 +25,7 @@ The long-term ambition is a learner-owned system with understandable controls, p
 
 ## Proposed validation
 
-One initial test could connect a sensor node to a computer on the learner's own network, log a reading, and show a rule that responds to it. Disconnect the internet while keeping the network available, then document which functions still work. The W3C Web of Things architecture is a useful reference for thinking about device and application interfaces, not a claim that our prototype conforms to it.
-
-- [W3C Web of Things Architecture 1.1](https://www.w3.org/TR/wot-architecture/)
+One initial test could connect a sensor node to a computer on the learner's own network, log a reading, and show a rule that responds to it. Disconnect the internet while keeping the network available, then document which functions still work.
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-5-041-personal-intelligence-laboratory-bn.html) · [Phase 05 index](/posts/fingeen-the-future.html)
 

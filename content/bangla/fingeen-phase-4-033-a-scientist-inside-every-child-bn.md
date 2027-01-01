@@ -23,8 +23,6 @@ tags:
 
 ফিঙিনের এই চিন্তায় বিভিন্ন আগ্রহ আর সক্ষমতার বাচ্চাদের জায়গা থাকবে। নিরাপদে পর্যবেক্ষণ, পরিমাপ, আঁকা, ব্যাখ্যা আর কিছু বানানোর সুযোগ তৈরি করতে চাই। কে কত দ্রুত একটা ডিভাইস বানাল তা দিয়ে বাচ্চাদের বিচার করতে চাই না।
 
-[আরও পড়তে](https://www.nationalacademies.org/read/24783/chapter/3)
-
 [Read in English](/posts/fingeen-phase-4-033-a-scientist-inside-every-child.html) · [চতুর্থ পর্বের সব লেখা](/posts/fingeen-people-education-manufacturing-bn.html)
 
 [Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

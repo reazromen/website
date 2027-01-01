@@ -2,7 +2,7 @@
 title: Open Scientific Instruments for Everyone
 url: /posts/fingeen-phase-5-045-open-scientific-instruments.html
 date: '2027-01-02'
-read_time: 2
+read_time: 1
 excerpt: A scientific instrument should make its measurement process understandable,
   not merely display a convincing number.
 draft: false
@@ -25,9 +25,7 @@ FINGEEN's ambition is to explore educational instruments that can be repaired an
 
 ## Proposed validation
 
-Choose one measurement and compare repeated readings with a suitable reference instrument under controlled conditions. Record the reference, sensor revision, units and environmental conditions. Estimate variation across repeats before assigning a useful range. The WMO instrument guide illustrates the importance of observation methods and measurement quality in meteorological work.
-
-- [WMO Guide to Instruments and Methods of Observation](https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/instruments-and-methods-of-observation-programme-imop/guide-instruments-and-methods-of-observation-wmo-no-8)
+Choose one measurement and compare repeated readings with a suitable reference instrument under controlled conditions. Record the reference, sensor revision, units and environmental conditions. Estimate variation across repeats before assigning a useful range.
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-5-045-open-scientific-instruments-bn.html) · [Phase 05 index](/posts/fingeen-the-future.html)
 

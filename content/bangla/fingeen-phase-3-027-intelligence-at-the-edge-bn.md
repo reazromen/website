@@ -23,15 +23,9 @@ tags:
 
 এজ প্রসেসিং দিয়ে কাঁচা ডাটা বাইরে পাঠানোর প্রয়োজন কমানো যায়, কিছু কাজ অফলাইনেও চালু রাখা যায়। তবে পুরো সিস্টেম কীভাবে বানানো হয়েছে তার ওপর গোপনীয়তা নির্ভর করে। নেটওয়ার্ক বন্ধ হলে ডিভাইসের মৌলিক কাজগুলো কীভাবে চলবে সেটা পরিষ্কার রাখতে চাই। আরও উন্নত ফিচার পরীক্ষা করে দরকার প্রমাণ হইলে যোগ করব।
 
-## আরও পড়ার জন্য
-
-- [Espressif ESP-DL introduction](https://docs.espressif.com/projects/esp-dl/en/latest/introduction/readme.html)
-
 ## কীভাবে পরীক্ষা করা যায়
 
 একই ধরনের আলাদা করে রাখা সেন্সর ডাটায় সাধারণ নিয়ম আর ছোট একটা মডেল চালিয়ে তুলনা করা যায়। ভুল অ্যালার্ম, শনাক্ত করতে না পারা ঘটনা, মেমোরি আর inference-এর সময় লিখে রাখব। যে ডাটা দিয়ে মডেল শেখানো হয়েছে সেখানে ভালো ফল পেলেই সেটা ডিভাইসে দিয়ে দেব না।
-
-- [NIST AI Risk Management Framework](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)
 
 [Read in English](/posts/fingeen-phase-3-027-intelligence-at-the-edge.html) · [তৃতীয় পর্বের সব লেখা](/posts/fingeen-science-and-engineering-bn.html)
 

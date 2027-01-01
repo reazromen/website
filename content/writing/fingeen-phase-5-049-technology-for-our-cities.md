@@ -25,9 +25,7 @@ The aim is to learn whether a modest intervention helps someone make a better de
 
 ## Proposed validation
 
-For a small mapping study, define the area, record only necessary observations, and compare them with an authorized public map. If OpenStreetMap data is used, retain the required attribution and respect its licensing conditions. The output could identify questions for further investigation rather than make an unsupported diagnosis of public infrastructure.
-
-- [OpenStreetMap copyright and licensing](https://www.openstreetmap.org/copyright)
+For a small mapping study, define the area, record only necessary observations, and compare them with an authorized public map. Any dataset we use must comply with its licensing and attribution requirements. The output could identify questions for further investigation rather than make an unsupported diagnosis of public infrastructure.
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-5-049-technology-for-our-cities-bn.html) · [Phase 05 index](/posts/fingeen-the-future.html)
 

@@ -19,11 +19,9 @@ tags:
 
 When explaining a network, I can begin with two devices exchanging information, show the actual message and then introduce the relevant English terms. This gives the technical vocabulary a purpose before a learner is asked to remember it.
 
-UNESCO advocates mother-tongue-based multilingual education, particularly in early schooling. This does not mean eliminating English technical terms. In our materials, Bangla explanations can sit alongside the terminology learners will encounter in documentation and code.
+We want to begin with explanations in the learner's familiar language without eliminating English technical terms. In our materials, Bangla explanations can sit alongside the terminology learners will encounter in documentation and code.
 
 We need to test the language with actual readers, not simply translate an English manual. If a learner can describe the mechanism without repeating our exact sentences, the explanation is doing something useful.
-
-[Further reading](https://www.unesco.org/en/articles/why-mother-language-based-education-essential)
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-4-032-learning-technology-in-bangla-bn.html) · [Phase 04 index](/posts/fingeen-people-education-manufacturing.html)
 
