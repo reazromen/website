@@ -29,3 +29,5 @@ Ten essays on the ideas behind FINGEEN.
 - FG-010: [Why I Build](/posts/fingeen-phase-1-010-why-i-build.html)
 
 [বাংলায় পড়ুন](/posts/fingeen-origin-and-philosophy-bn.html)
+
+[Phase 02: Products & Experiments](/posts/fingeen-products-and-experiments.html)

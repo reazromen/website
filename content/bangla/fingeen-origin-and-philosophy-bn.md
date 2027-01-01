@@ -29,3 +29,5 @@ tags:
 - FG-010: [আমি কেন বানাই](/posts/fingeen-phase-1-010-why-i-build-bn.html)
 
 [Read in English](/posts/fingeen-origin-and-philosophy.html)
+
+[দ্বিতীয় পর্ব: প্রোডাক্ট ও পরীক্ষা-নিরীক্ষা](/posts/fingeen-products-and-experiments-bn.html)
