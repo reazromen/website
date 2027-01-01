@@ -30,3 +30,5 @@ tags:
 - FG-020: [মানুষের কাজে লাগে এমন যন্ত্র](/posts/fingeen-phase-2-020-machines-that-serve-people-bn.html)
 
 [Read in English](/posts/fingeen-products-and-experiments.html) · [প্রথম পর্ব: শুরু ও চিন্তার গল্প](/posts/fingeen-origin-and-philosophy-bn.html)
+
+[তৃতীয় পর্ব: বিজ্ঞান ও প্রকৌশল](/posts/fingeen-science-and-engineering-bn.html)
