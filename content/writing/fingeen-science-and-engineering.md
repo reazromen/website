@@ -30,3 +30,5 @@ Ten research-informed essays on the principles behind our experiments. Proposed 
 - FG-030: [Why We Build on Open Source](/posts/fingeen-phase-3-030-why-we-build-on-open-source.html)
 
 [বাংলায় পড়ুন](/posts/fingeen-science-and-engineering-bn.html) · [Phase 02: Products & Experiments](/posts/fingeen-products-and-experiments.html)
+
+[Phase 04: People, Education & Manufacturing](/posts/fingeen-people-education-manufacturing.html)
