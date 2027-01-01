@@ -2,7 +2,7 @@
 title: Your Old Computer Is Not Obsolete
 url: /posts/fingeen-phase-2-014-old-computer-not-obsolete.html
 date: '2027-01-02'
-read_time: 3
+read_time: 1
 excerpt: A computer can be obsolete for one job and still useful for another.
 draft: false
 featured: false
@@ -16,8 +16,6 @@ tags:
 - fingeen-editorial-phase-2
 ---
 
-A computer can be obsolete for one job and still useful for another.
-
 A machine that struggles with a modern game might still be able to serve a small website, collect sensor readings or host a programming environment. That depends on its processor, memory, storage health, operating-system support and the particular workload.
 
 An experiment I want BYFR learners to try is a local service: a computer receives a message from another device, stores it and displays the result in a browser. The exercise introduces networking, storage and application logic without necessarily requiring a cloud account.
@@ -27,3 +25,5 @@ There are sensible limits to reuse. An unsupported operating system should not b
 The purpose is to evaluate what we own before deciding what to buy. Reuse is an engineering decision, not an obligation to preserve every machine.
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-2-014-old-computer-not-obsolete-bn.html) · [All articles in Phase 02](/posts/fingeen-products-and-experiments.html)
+
+[Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect

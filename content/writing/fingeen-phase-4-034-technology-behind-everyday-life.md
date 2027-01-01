@@ -2,7 +2,7 @@
 title: Teaching the Technology Behind Everyday Life
 url: /posts/fingeen-phase-4-034-technology-behind-everyday-life.html
 date: '2027-01-02'
-read_time: 3
+read_time: 1
 excerpt: A familiar object can become the starting point for an unfamiliar technical
   idea.
 draft: false
@@ -17,8 +17,6 @@ tags:
 - fingeen-editorial-phase-4
 ---
 
-A familiar object can become the starting point for an unfamiliar technical idea.
-
 A mobile phone sends and receives information, a router forwards traffic and a weather application presents measurements from other systems. Instead of trying to replicate each commercial product, we can select one mechanism and construct a small, understandable model.
 
 For example, an authorized two-device network can illustrate how a message travels. The learner can introduce a delay and observe the effect. This is an experiment about communication, not an imitation of a complete telecom network.
@@ -28,3 +26,5 @@ Our curriculum should connect familiar experiences to technical concepts and gra
 [Further reading](https://www.nationalacademies.org/read/24783/chapter/2)
 
 [বাংলায় পড়ুন](/posts/fingeen-phase-4-034-technology-behind-everyday-life-bn.html) · [Phase 04 index](/posts/fingeen-people-education-manufacturing.html)
+
+[Reaz Romen](/author/reaz-romen.html) · Intelligent Systems Architect
