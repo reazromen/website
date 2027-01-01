@@ -32,3 +32,5 @@ tags:
 [Read in English](/posts/fingeen-science-and-engineering.html) · [দ্বিতীয় পর্ব: প্রোডাক্ট ও পরীক্ষা-নিরীক্ষা](/posts/fingeen-products-and-experiments-bn.html)
 
 [চতুর্থ পর্ব: মানুষ, শিক্ষা ও উৎপাদন](/posts/fingeen-people-education-manufacturing-bn.html)
+
+[পাঁচ পর্বের সব লেখা](/posts/fingeen-editorial-master-index-bn.html)
